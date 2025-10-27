@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.hero-overlay {
+  background-image: radial-gradient(circle at center, rgba(255,215,0,0.06), rgba(75,30,0,0.6));
+}
+body { background: linear-gradient(180deg, #fffaf0, #fff5e1); }
